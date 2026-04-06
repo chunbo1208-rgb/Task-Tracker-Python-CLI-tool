@@ -1,0 +1,21 @@
+[
+    {
+    "type" : "list",
+    "id" : "l1", 
+    "name" : "AI Learning",
+    "tags" : ["Math", "CS" ],
+    "description" : "This list is used for the preparation knowledge of dive deeper in AI"
+
+},
+{
+    "type" : "task",
+    "id": "t1",
+    "name" : "Learning Numpy",
+    "tags" :["Math", "Python"],
+    "list" : "AI Learning",
+    "deadline" : "2026-04-13",
+    "description" : "This task is used for learning Numpy",
+    "prior" : 3,
+    "state" : "Waiting"
+}
+]
